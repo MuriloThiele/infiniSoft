@@ -1,0 +1,75 @@
+/* Dark theme scoped to the InfiniSoft Saúde product page.
+   Prefixed with "sd-" so it never collides with the shared light theme. */
+body.saude-body{
+  background:#0A0F1E;
+  color:#F2F6FC;
+}
+.sd-section{padding:100px 0;position:relative;overflow:hidden}
+@media(max-width:768px){.sd-section{padding:64px 0}}
+.sd-wrap{max-width:1180px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+.sd-kicker{
+  font-family:'Courier New',monospace;font-size:12px;font-weight:700;color:#00E5FF;
+  letter-spacing:2px;text-transform:uppercase;display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;
+}
+.sd-kicker::before{content:"//";opacity:.7}
+.sd-h2{font-size:clamp(26px,4vw,38px);font-weight:800;margin:0 0 14px;color:#F2F6FC;letter-spacing:-.5px}
+.sd-p{color:#8CA0C4;margin:0 0 16px;font-size:16px}
+.sd-head{max-width:680px;margin-bottom:52px}
+.sd-glow{position:absolute;border-radius:50%;pointer-events:none;z-index:0;opacity:.5}
+.sd-grid{display:grid;gap:24px;position:relative;z-index:1;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.sd-card{background:#121A2E;border:1px solid #27395C;border-radius:16px;padding:28px;position:relative;z-index:1}
+.sd-card.alt{background:#182545;border-color:#00E5FF}
+.sd-chip{width:52px;height:52px;border-radius:14px;background:#182545;border:1px solid #00E5FF;display:flex;align-items:center;justify-content:center;margin-bottom:18px}
+.sd-chip svg{width:26px;height:26px;stroke:#00E5FF;fill:none;stroke-width:1.8}
+.sd-idx{font-family:'Courier New',monospace;font-size:12px;font-weight:700;color:#00E5FF;margin-bottom:10px;display:block}
+.sd-h3{font-size:18px;font-weight:800;color:#F2F6FC;margin:0 0 6px}
+
+.sd-btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:15px;padding:14px 26px;border-radius:10px;cursor:pointer;border:1px solid transparent;transition:transform .15s ease, box-shadow .15s ease}
+.sd-btn:hover{transform:translateY(-2px)}
+.sd-btn-primary{background:#00E5FF;color:#04141A}
+.sd-btn-primary:hover{box-shadow:0 8px 30px rgba(0,229,255,.25)}
+.sd-btn-ghost{background:transparent;color:#F2F6FC;border-color:#27395C}
+.sd-btn-ghost:hover{border-color:#00E5FF}
+
+.sd-pipeline{display:flex;align-items:flex-start;gap:0;flex-wrap:wrap;position:relative;z-index:1}
+.sd-pipe-step{flex:1 1 160px;min-width:150px;text-align:center;padding:0 8px}
+.sd-pipe-step .sd-chip{margin:0 auto 16px auto}
+.sd-step-label{font-family:'Courier New',monospace;font-size:10px;color:#8CA0C4;letter-spacing:1px;display:block;margin-bottom:10px}
+.sd-pipe-line{flex:0 0 30px;height:1px;background:#27395C;margin-top:26px;min-width:20px}
+@media(max-width:800px){.sd-pipe-line{display:none}}
+
+.sd-table-wrap{overflow-x:auto;border:1px solid #27395C;border-radius:16px;position:relative;z-index:1}
+.sd-table{width:100%;border-collapse:collapse;min-width:600px;font-size:14px}
+.sd-table th{font-family:'Courier New',monospace;font-size:11px;letter-spacing:1px;text-transform:uppercase;color:#9fd3ee;text-align:left;padding:16px 20px;background:#182545;border-bottom:1px solid #27395C}
+.sd-table th.hl{color:#9fd3ee}
+.sd-table td{padding:16px 20px;border-bottom:1px solid #27395C;color:#9fd3ee}
+.sd-table tr:last-child td{border-bottom:none}
+.sd-table td:first-child{color:#9fd3ee;font-weight:700}
+.sd-table td.hl{color:#9fd3ee;font-weight:700;background:rgba(0,229,255,.06)}
+.sd-table tbody tr:nth-child(odd){background:rgba(255,255,255,.02)}
+
+.sd-timeline{position:relative;padding-left:26px}
+.sd-timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:1px;background:#27395C}
+.sd-tl-item{position:relative;margin-bottom:22px}
+.sd-tl-dot{position:absolute;left:-26px;top:2px;width:13px;height:13px;border-radius:50%;background:#00E5FF;box-shadow:0 0 0 4px rgba(0,229,255,.15)}
+.sd-tl-dot.alt{background:#7C5CFC;box-shadow:0 0 0 4px rgba(124,92,252,.15)}
+.sd-tl-date{font-family:'Courier New',monospace;font-size:10px;color:#8CA0C4;letter-spacing:1px;margin-bottom:4px}
+
+.sd-mockup{background:#121A2E;border:1px solid #27395C;border-radius:16px;padding:22px;box-shadow:0 30px 80px rgba(0,0,0,.45);position:relative;z-index:1}
+.sd-mockup-inner{background:#070A14;border:1px solid #27395C;border-radius:12px;padding:22px}
+
+.sd-check{display:flex;flex-direction:column;gap:18px}
+.sd-check-item{display:flex;gap:14px;align-items:flex-start;color:#F2F6FC;font-size:15px}
+.sd-check-item svg{flex-shrink:0;margin-top:2px}
+
+.sd-reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease, transform .7s ease}
+.sd-reveal.in{opacity:1;transform:translateY(0)}
+
+.sd-hero-stats{display:flex;gap:34px;margin-top:48px;flex-wrap:wrap}
+.sd-hero-stats .n{font-size:26px;font-weight:800;color:#00E5FF}
+.sd-hero-stats .l{font-size:12px;color:#8CA0C4}
+
+.sd-footer-cta{
+  background:#182545;border:1px solid #00E5FF;border-radius:20px;padding:50px;
+  display:flex;justify-content:space-between;align-items:center;gap:40px;flex-wrap:wrap;position:relative;z-index:1;
+}
